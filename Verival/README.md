@@ -1,4 +1,4 @@
-Verificaação e Validação
+Verificação e Validação
 =======
 
 Plano de V&V da aplicação Grandes Pontos
@@ -26,10 +26,10 @@ Dependências:
 Instalando Dependências:
 ============
 
-Install [Chef](https://downloads.chef.io/chef-client/ubuntu/)
+Instale o [Chef](https://downloads.chef.io/chef-client/ubuntu/):
 
     $ curl -L https://www.opscode.com/chef/install.sh | sudo bash
 
-Run Chef
+Execute o Chef sobre o arquivo de dependências na raiz do documento:
 
     # chef-apply dependencies.rb
