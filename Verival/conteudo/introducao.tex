@@ -28,6 +28,7 @@ Como resultado deste trabalho, espera-se que as seguintes respostas sejam respon
 	\item [O código esta com baixo acoplamento?] Espera-se chamadas com poucos parâmetros entre si, mostrando pouca dependência entre elas.
 	\item [O código segue um \textit{style code} padrão?] Se a linguagem possuir um estilo de código, o sistema deve segui-lo. Caso contrario, deve definir suas próprias regras e segui-las.
 	\item [O código apresenta performance aceitável?] O tempo de resposta das ações do jogo devem estar abaixo dos intervalos de tempo estipulados.
+	\item [Manter um padrão de escrita do código influência na manutabilidade?] Espera-se que o código seja legível para qualquer desenvolvedor que for inserido posteriormente ao projeto.
 \end{description}
 
 % subsection formula_o_do_problema (end)
@@ -67,11 +68,9 @@ Como resultado deste trabalho, espera-se que as seguintes respostas sejam respon
 \subsection{Justificativas} % (fold)
 \label{sub:justificativas}
 
-Basicamente, essa seção deve responder à seguinte questão: {\bf POR QUE FAZER}?
-
-As justificativas consistem em uma descrição e argumentações sobre as razões e motivações da escolha do tema de projeto em questão, de maneira a esclarecer as razões pelas quais o presente projeto é importante.
-
-Essa descrição/argumentação deve indicar:
+	A programação é a atividade central do desenvolvimento de software. Esta atividade sempre será  realizada. Muitas vezes a existência de um software funcionando não significa dizer que  este software não possui problemas, pelo contrário talvez ele seja um produto de baixa qualidade de código e que possua um alto custo para a manutenibilidade. Acredita-se que um bom software, em relação a sua manutenção, seja aquele que possui como documentação o próprio código. A qualidade do código afeta a qualidade do produto. Desta forma, os erros de programação podem acarretar em altos custos financeiros. Tendo esses pontos de vistas levantados nota-se a importância da utilização de boas técnicas de programação para produção de um software de qualidade.
+	O “terror” do engenheiro de software e do bom programador é realizar a manutenção do código de outra pessoa, ou código legado \cite{codecraft2006}. Existem diversos exemplos de códigos que possuem uma lógica relativamente simples, mas sua estrutura ou escrita não deixam isso claro, aumentando o custo da manutenibilidade. Isso se dá exatamente pela falta de aplicação de boas práticas, ou técnicas, de programação.
+	As técnicas de programação entram no ponto de facilitar a manutenção e, por consequência, diminuir seu custo. Se uma pessoa gasta mais tempo para modificar um trecho de código, mais cara se torna a operação (sendo, inclusive, inviável, financeiramente e/ou temporalmentente, em algumas situações). Além disso, a ausência de algumas dessas técnicas comuns podem acabar por trazer outros problemas relacionados ao desempenho do software. Isso significa que o software pode ficar mais lento ou dar brechas para um ataque ou pane. 
 
 \begin{itemize}
   \item A importância do tema a ser investigado.
