@@ -45,7 +45,11 @@
 % \thispagestyle{empty}
 % \IEEEdisplaynotcompsoctitleabstractindextext
 % \IEEEpeerreviewmaketitle
-  
+
+\phantomsection
+\addcontentsline{toc}{chapter}{Lista de Termos}\label{acrom}
+\printglossary[type=\acronymtype,title=\centering Lista de Termos,toctitle=Lista de Termos]
+\newpage
 %\onecolumn   %Para texto em uma coluna
 %\twocolumn   %Para texto em duas colunas
 % \begin{multicols}{2} % Insira dentro das {}  aquantidade de colunas desejadas
@@ -74,13 +78,10 @@
 % \addcontentsline{toc}{chapter}{Gloss\'ario\label{glossary}}
 % % \setlength{\glsdescwidth}{0.48\textwidth}%
 % \printglossary[title=Gloss\'ario]
-% % \newpage
-% \phantomsection
-% \addcontentsline{toc}{chapter}{Lista de Termos}\label{acrom}
-% \printglossary[type=\acronymtype,title=Lista de Termos,toctitle=Lista de Termos]
+% \newpage
 
 
-% \glsaddall
+  \glsaddall
 
 
   \bibliographystyle{abnt-alf}%{IEEEtran}%{abnt-num}%{ieeetr}%{abnt-alf}

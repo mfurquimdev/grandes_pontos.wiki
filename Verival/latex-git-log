@@ -100,7 +100,7 @@ say '\begin{tabular}{lp{12cm}}
 \iflanguage{ngerman}{\shorthandoff{"}}{}';
 
 if ($print_author) {
-    say "\\begin{longtable}{|r|l|l|p{7cm}|r|r|r|}";
+    say "\\begin{longtable}{|r|c|l|m{7cm}|r|r|r|}";
 }
 else {
     say "\\begin{longtable}{|rll${width}rrr|}";
