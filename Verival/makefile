@@ -1,5 +1,9 @@
 # É só escrever o comando "make". Entro com "make clean" para limpar a sujeira e
 # "make buildclean" para deletar o pdf
+BRANCH=$(shell git symbolic-ref --short HEAD)
+# TARGET = "$(notdir $(PWD))".pdf
+TARGET = $(BRANCH).pdf
+
 
 NPROCS := 1
 OS := $(shell uname)
@@ -10,8 +14,7 @@ ifeq ($J,)
 ifeq ($(OS),Linux)
   NPROCS := $(shell grep -c ^processor /proc/cpuinfo)
 else ifeq ($(OS),Darwin)
-  # NPROCS := $(shell system_profiler | awk '/Number of CPUs/ {print $$4}{next;}')
-  NPROCS := 1
+  NPROCS := $(shell system_profiler | awk '/Number of CPUs/ {print $$4}{next;}')
 endif # $(OS)
 
 else
@@ -23,10 +26,10 @@ endif # $J
 all: clean history
 	@echo "Using" $(NPROCS) "jobs"
 	@make do -j$(NPROCS)
-	mv main.pdf "$(notdir $(PWD)).pdf"
+	mv main.pdf $(TARGET)
 	clear
-	@echo "Informações do arquivo gerado:" $(notdir $(PWD)).pdf
-	pdfinfo "$(notdir $(PWD)).pdf"
+	@echo "Informações do arquivo gerado:" $(TARGET)
+	pdfinfo $(TARGET)
 	rm -rf main.pdf
 
 history:
