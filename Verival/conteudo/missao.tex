@@ -20,13 +20,31 @@
 % Cada missão fornece um contexto diferente para o esforço de teste e altera a maneira como o teste deverá ser abordado.
 
 
-\begin{itemize}
-	\item localizar o maior número de erros possível;
-	\item informar sobre os riscos perceptíveis do projeto;
-	\item verificar uma especificação (requisitos, design ou alegações);
-	\item informar sobre a qualidade do produto;
-	\item satisfazer os envolvidos;
-	\item aceitação do produto;
-\end{itemize}
+% \begin{itemize}
+% 	\item localizar o maior número de erros possível;
+% 	\item informar sobre os riscos perceptíveis do projeto;
+% 	\item verificar uma especificação (requisitos, design ou alegações);
+% 	\item informar sobre a qualidade do produto;
+% 	\item satisfazer os envolvidos;
+% 	\item aceitação do produto;
+% \end{itemize}
+
+\begin{center}
+\begin{tabular}{|m{7cm}|m{7cm}|}
+\hline
+\multicolumn{1}{|c|}{\textbf{Preocupacões}} & \multicolumn{1}{c|}{\textbf{Soluções}} \\ \hline
+Localizar o maior número de erros possível    & Ferramentas e Inspeção \\ \hline
+Localizar problemas importantes & Análise do Valor Limite \\ \hline
+Avaliar os riscos da qualidade perceptível & Inspeção - Estimativa de defeitos \\ \hline
+Informar sobre os riscos perceptíveis do projeto & Inspeção e análise estática \\ \hline
+Certificar segundo um padrão & Inspeção \\ \hline
+Informar sobre a qualidade do produto & {\code JSHint} (análise estática)  \\ \hline
+Satisfazer os envolvidos & CodeClimate \\ \hline
+Informar sobre os testes    & {\it Feedback} pra equipe de Técnicas de Programação \\ \hline
+Aceitação do produto & Teste caixa branca e caixa preta \\ \hline
+\end{tabular}
+\end{center}
+
+
 
 % section miss_o_de_testes (end)
