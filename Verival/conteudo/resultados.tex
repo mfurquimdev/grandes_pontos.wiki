@@ -1,13 +1,113 @@
 \section{Resultados Alcançados} % (fold)
 \label{sec:resultados_alcan_ados}
 
-Em relação aos objetivos planejados, faça uma análise crítica dos resultados que foram alcançados. 
+% Em relação aos objetivos planejados, faça uma análise crítica dos resultados que foram alcançados. 
+% \begin{itemize}
+% 	\item Todos os objetivos foram alcançados?
+% 	\item Quais foram parcialmente alcançados? Por que?
+% 	\item O produto é relevante? Por que?
+% 	\item Proponha trabalhos futuros.
+% \end{itemize}
+
+Apesar dos \textit{feedbacks}, correções necessárias para melhorar a qualidade do código não
+foram aplicadas, com a evolução do código veio também a evolução dos defeitos, e a medida
+que o código crescia os defeitos aumentavam em número e complexidade. Como o fator humano
+não foi levado em consideração durante o planejamento do projeto, assim que a equipe perdeu dois integrantes, o desenvolvimento do projeto foi priorizado para entregar um produto final funcional ao invés da correção dos defeitos produzidos durante a codificação do projeto. Apesar de estarem  seguindo a
+metodologia ágil no ínicio do projeto, os defeitos não eram corrigidos quando encontrados, o que acabou
+gerando um acumulo de defeitos. Devido a falhas no planejamento das duas equipes, os resultados
+esperados não foram obtidos com perfeição, mas sobre os resultados obtidos dentro do contexto do projeto é possível afirmar que`:
+
 \begin{itemize}
-	\item Todos os objetivos foram alcançados?
-	\item Quais foram parcialmente alcançados? Por que?
-	\item O produto é relevante? Por que?
-	\item Proponha trabalhos futuros.
+	\item Mesmo seguindo a metodologia ágil se os defeitos não forem corrigidos eles vão se
+acumular e virar uma bola de neve, para que a metodologia funcione como deveria os
+princípios como, por exemplo, reagir bem a mudanças devem ser seguidos.
+	\item Deixar os testes para o fim do projeto é descobrir defeitos tardiamente, e descobrir
+defeitos quando o produto já está praticamente pronto desmotiva os desenvolvedores no
+que diz respeito as correções que precisam ser feitas.
+	\item Descobrir defeitos e não tomar ações corretivas prejudica o código tanto quanto não
+descobrir defeitos.
+	\item É possível observar que a qualidade do código descresce se medidas corretivas não forem tomadas durante o decorrer do projeto, isso pode ser observado, por exemplo, nas notas obtidas pelo codeClimate.
+
+	\item Foi possível observar o crescimento da quantidade de defeitos através das inspeções de código o que mostra que a técnica funciona mesmo quando apenas uma parte da equipe tem conhecimento da linguagem em questão.
+        
+ 
 \end{itemize}
+
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|c|}
+\hline 
+\multirow{2}{*}{\textbf{Nome}} & \multicolumn{2}{c|}{\textbf{Defeitos}} & \multicolumn{3}{c|}{\textbf{Dados da preparação}} & \multicolumn{2}{c|}{\textbf{Média de detecção}}\tabularnewline
+\cline{2-8} 
+ & \textbf{Crítico} & \textbf{Normal} & \textbf{(LOC)} & \textbf{Tempo (hora)} & \textbf{LOC/h} & \textbf{Defeitos Críticos/h} & \textbf{Defeitos/h}\tabularnewline
+\hline 
+\hline 
+\textbf{Ludimila} & 7 & 1 & 169 & 0,72 & 234,72 & 9,72 & 11,11 \tabularnewline
+\hline 
+\textbf{Luiz} & 4 & 2 & 169 & 0,08 & 2112,5 & 50 & 75 \tabularnewline
+\hline 
+\textbf{Mateus} & 5 & 1 & 169 & 0,13 & 1300 & 38,46 & 46,15 \tabularnewline
+\hline 
+\end{tabular}
+\caption{Defeitos identificados e eficiência da inspeção da Sprint 2}
+\end{table}
+
+\begin{table}[H]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{|l|l|l|l|l|l|}
+\hline 
+\textbf{Defeitos de A} & 9 & \textbf{Defeitos de B} & 6 & \textbf{Defeitos em Comum} & 4\tabularnewline
+\hline 
+\textbf{Defeitos estimados} & 13,5 & \textbf{Total encontrado} & 11 & \textbf{Defeitos Remanescentes} & 2,5\tabularnewline
+\hline 
+\textbf{Defeitos/página} & 2,6 & \textbf{Tempo de Inspeção} & 1,7 & \textbf{Defeitos/hora} & 6,47\tabularnewline
+\hline 
+\end{tabular}
+}
+\caption{Estimativas e defeitos remanescentes da inspeção da Sprint 2}
+\end{table}
+
+\begin{table}[H]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline 
+\multicolumn{2}{|c|}{\textbf{Defeitos}} & \multicolumn{3}{c|}{\textbf{Grupos}} & \multicolumn{2}{c|}{\textbf{Defeitos}}\tabularnewline
+\hline 
+\textbf{Leves} & \textbf{Críticos} & \textbf{A} & \textbf{B} & \textbf{Comum} & \textbf{Estimativa} & \textbf{Remanescentes}\tabularnewline
+\hline 
+\hline 
+8 & 15 & 13 & 16 & 6 & 34.67 & 11.67\tabularnewline
+\hline 
+\end{tabular}
+}
+\caption{Estimativas e defeitos remanescentes da inspeção da Sprint 3}
+\end{table}
+
+\begin{table}[H]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{|c|c|c|c|c|c|c|c|}
+\hline 
+\multirow{2}{*}{\textbf{Nome}} & \multicolumn{2}{c|}{\textbf{Defeitos}} & \multicolumn{3}{c|}{\textbf{Dados de Preparação}} & \multicolumn{2}{c|}{\textbf{Média de detecção}}\tabularnewline
+\cline{2-8} 
+ & \textbf{Críticos} & \textbf{Leves} & \textbf{Tamanho} & \textbf{Tempo} & \textbf{LOC/h} & \textbf{Defeitos Críticos/h} & \textbf{Defeitos/h}\tabularnewline
+\hline 
+\hline 
+\textbf{Ludimila} & 5 & 4 & 621 & 0.40 & 1552.50 & 12.50 & 22.50\tabularnewline
+\hline 
+\textbf{Luiz} & 5 & 4 & 621 & 0.33 & 1881.82 & 15.15 & 27.27\tabularnewline
+\hline 
+\textbf{Mateus} & 8 & 8 & 621 & 0.33 & 1881.82 & 24.24 & 48.48\tabularnewline
+\hline 
+\end{tabular}
+}
+\caption{Defeitos identificados e eficiência da inspeção da Sprint 3}
+\end{table}
+
+
 
 
 % section resultados_alcan_ados (end)

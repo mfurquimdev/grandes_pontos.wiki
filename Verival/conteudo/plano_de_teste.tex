@@ -1,0 +1,167 @@
+\section{Missão de Testes} % (fold)
+\label{sec:miss_o_de_testes}
+
+% \it
+% Forneça em sentenças breves a definição da missão do esforço de avaliação. Essas sentenças poderão incorporar uma ou mais preocupações incluindo: 
+% \begin{itemize}
+% 	\item localizar o maior número de erros possível;
+% 	\item localizar problemas importantes;
+% 	\item avaliar os riscos da qualidade perceptível;
+% 	\item informar sobre os riscos perceptíveis do projeto;
+% 	\item certificar segundo um padrão;
+% 	\item verificar uma especificação (requisitos, design ou alegações);
+% 	\item informar sobre a qualidade do produto;
+% 	\item satisfazer os envolvidos;
+% 	\item informar sobre os testes;
+% 	\item cumprir as determinações do processo;
+% 	\item aceitação do produto;
+% 	\item e assim por diante.
+% \end{itemize}
+% Cada missão fornece um contexto diferente para o esforço de teste e altera a maneira como o teste deverá ser abordado.
+
+
+% \begin{itemize}
+% 	\item localizar o maior número de erros possível;
+% 	\item informar sobre os riscos perceptíveis do projeto;
+% 	\item verificar uma especificação (requisitos, design ou alegações);
+% 	\item informar sobre a qualidade do produto;
+% 	\item satisfazer os envolvidos;
+% 	\item aceitação do produto;
+% \end{itemize}
+
+\begin{center}
+\begin{tabular}{|m{7cm}|m{7cm}|}
+\hline
+\multicolumn{1}{|c|}{\textbf{Preocupacões}} & \multicolumn{1}{c|}{\textbf{Soluções}} \\ \hline
+Localizar o maior número de erros possível    & Ferramentas e Inspeção \\ \hline
+Localizar problemas importantes & Análise do Valor Limite \\ \hline
+Avaliar os riscos da qualidade perceptível & Inspeção - Estimativa de defeitos \\ \hline
+Informar sobre os riscos perceptíveis do projeto & Inspeção e análise estática \\ \hline
+Certificar segundo um padrão & Inspeção \\ \hline
+Informar sobre a qualidade do produto & {\code JSHint} (análise estática)  \\ \hline
+Satisfazer os envolvidos & CodeClimate \\ \hline
+Informar sobre os testes    & {\it Feedback} pra equipe de Técnicas de Programação \\ \hline
+Aceitação do produto & Teste caixa branca e caixa preta \\ \hline
+\end{tabular}
+\end{center}
+
+
+
+% section miss_o_de_testes (end)
+
+\section{Itens de Testes} % (fold)
+\label{sec:itens_o_de_testes}
+
+% É impossível testar 100\% do software. Desta forma, é essencial para o sucesso do projeto selecionar os produtos e componentes de software mais apropriados e importantes para o teste. Os itens escolhidos para teste representarão um equilíbrio entre o custo, o risco e a necessidade de verificá-los.
+
+% Listar os produtos ou componentes de produto que serão testados, descrevendo:
+
+% \begin{description}
+% 	\item [Item de Teste:] Nome do produto ou componente a ser testado;
+% 	\item [Potencial Modo de Falha:] Descrição da(s) falha(s) normalmente verificada(s) no produto ou componentes a serem testados;
+% 	\item [Potencial Efeito da Falha:] Descrição das consequências da falha anteriormente descrita no sistema e/ou projeto;
+% 	\item [Potencial Causa da Falha:] Descrição das causas principais da falha anteriormente descrita;
+% 	\item [Níveis:] Descrever os níveis de teste que serão aplicados ao produto ou componente de software:
+% 	\begin{itemize}
+% 		\item Unidade (UNI);
+% 		\item Integração (INT);
+% 		\item Sistema (SIS);
+% 		\item Aceitação (ACE).
+% 	\end{itemize}
+% 	\item [Tipo:] Tipo de teste a ser aplicado no produto ou componente de produto.
+% \end{description}
+
+
+% Utilize o Excel ou Calc para escrver a tabela, em seguida utilize de plugins para gerar a converção. Substitua apenas as linhas referente aos itens, evitando assim perder a configuração
+% Extenção para Libreoffice: http://extensions.services.openoffice.org/en/project/calc2latex-macro-converting-openofficeorg-calc-spreadsheets-latex-tables
+\begin{minipage}{12cm}
+\begin{longtable}{|m{1.4cm}|m{3cm}|m{3cm}|m{3cm}|m{1.7cm}|m{1.7cm}|}
+\hline
+{\textbf{Item de Teste}} & {\textbf{Potencial Modo de Falha}} & {\textbf{Potencial Efeito da Falha}} & {\textbf{Potencial Causa da Falha}} & 
+{\textbf{Níveis\footnote{ Níveis = \textbf{U}nidade, \textbf{I}ntegração, \textbf{S}istema e \textbf{A}ceitação}}} & 
+{\textbf{Tipo\footnote{ Tipo = \textbf{F}uncional, \textbf{U}sabilidade, \textbf{D}esempenho, \textbf{C}onfiabilidade, \textbf{P}ortabilidade.}}} \\ \hline
+% SUBSTITUA APENAS DESSA LINHA PARA BAIXO
+{\it fetchDisc} & Execução & Erro é levantando no teste & Sequencia invalida de importação & U/I & F \\ \hline
+ Abrir {\code index.html} & Execução & Impossibilidade de iniciar jogo & Inexistência do arquivo & S & F \\ \hline
+ Verificar titulo & Execução & Execução de aplicação  invalida & Arquivo corrompido ou alterado sem autorização & A & U \\ \hline
+ Integridade & Desencontro de informações & Entrada em estados indesejados & Valor das variáveis ainda não definido ou atualizado & Teste de sistema & Caixa preta \\ \hline
+Aceitação do produto & Produto não funcional & Produto final diferente do planejado & Falha de comunicação entre integrantes do time & Aceitação & Caixa Branca \\ \hline
+Falta de padrão de codificação & Código ilegível & Produto funcional, mas de difícil manutenção & Desenvolvedores não seguiram o estilo de código & Aceitação & Análise estática e inspeção \\ \hline
+
+ % &  &  &  &  &\\ \hline
+\end{longtable}
+\end{minipage}
+
+
+\subsection*{Planejamento Caixa Branca}
+
+\begin{lstlisting}[language=JavaScript,label=rkalgoritm,caption={Teste para verificar o método de movimentar o peão.}]
+pawn.mode(x,y);
+click(x,y);
+assert(pawn.coordinates() != (x,y));
+
+pawn.mode(x,y);
+click(x+width,y+height);
+assert(pawn.coordinates() != (x,y));
+\end{lstlisting}
+
+
+
+De acordo com os requisitos do software, o movimento dos peões dá-se em zig-zag e, para tanto, deve obedecer a função \ref{matemagicanextmove}, gerando assim os resultado para os pares de valores (i,j) de acordo com a tabela \ref{nextpossiblemove}.
+
+
+\begin{lstlisting}[language=JavaScript,label=rkalgoritm,caption={Código de geração de index para o vetor de discos.}]
+var num = 0;
+if (j % 2 === 0) {
+	num = ((11-i)*5)+(j-1);
+} else {
+	num = ((i-1)*5)+(j-1);
+}
+
+\end{lstlisting}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|c|c|}
+\hline 
+\textbf{i\textbackslash{}j} & \textbf{0} & \textbf{1} & \textbf{2} & \textbf{3} & \textbf{4} & \textbf{5} & \textbf{6} & \textbf{7} & \textbf{8} & \textbf{9} & \textbf{10}\tabularnewline
+\hline 
+\hline 
+\textbf{0} & 0 & 5 & 10 & 15 & 20 & 25 & 30 & 35 & 40 & 45 & 50\tabularnewline
+\hline 
+\textbf{1} & 51 & 46 & 41 & 36 & 31 & 26 & 21 & 16 & 11 & 6 & 1\tabularnewline
+\hline 
+\textbf{2} & 2 & 7 & 12 & 17 & 22 & 27 & 32 & 37 & 42 & 47 & 52\tabularnewline
+\hline 
+\textbf{3} & 53 & 48 & 43 & 38 & 33 & 28 & 23 & 18 & 13 & 8 & 3\tabularnewline
+\hline 
+\textbf{4} & 4 & 9 & 14 & 19 & 24 & 29 & 34 & 39 & 44 & 49 & 54\tabularnewline
+\hline 
+\end{tabular}
+\caption{Tabela de valores de entrada e resultados esperados para função \textit{nextPossibleMove(x,y)}}
+\label{nextpossiblemove}
+\end{table}
+
+Fazendo a análise dos valores limites para
+
+\subsection*{Planejamento Caixa Preta}
+
+\begin{lstlisting}[language=Python,label=rkalgoritm,caption={Exemplo de teste caixa preta}]
+
+class ExampleTest2(JsCallTest):
+    """Example of functionality test"""
+
+    # @unittest.skip("skipping as Travis do not accept open browser")
+    def test_open_file(self):
+        """ Just open the file into the browser """
+        result = webbrowser.open("index.html")
+        self.assertTrue(result)
+
+    # @unittest.skip("skipping as Travis do not accept open browser")
+    def test_selenium(self):
+        """ Open the file into selenium and check the title """
+        self.driver = webdriver.Firefox()
+        self.driver.get("file:///" + os.getcwd() + "/index.html")
+        assert "Grandes Pontos" in self.driver.title
+\end{lstlisting}
+

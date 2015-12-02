@@ -1,0 +1,98 @@
+\section{Ajustes Realizados} % (fold)
+\label{sec:ajustes}
+
+
+
+
+
+
+	Os objetivos iniciais do projeto foram modificados afim de se obter um código com maior qualidade e manutenabilidade quando o produto fosse entregue.
+
+
+\begin{description}
+		\item[Objetivos Iniciais:] Acompanhar o desenvolvimento do jogo Grades Pontos afim de avaliar se a utilização de técnicas de programação resultam em um código com maior manutenibilidade e melhor performance. 
+
+		\item[Objetivos Ajustados:] Validar qualidade de código escrito pela equipe de desenvolvimento, realizar análise estática de código, orientar equipe de desenvolvimento  para a realização de testes, realizar inspeção manual de código a cada sprint, estimar defeitos remanescentes, rastrear e gerenciar defeitos, calcular efetividade da remoção de defeitos, implementar se possível testes caixa branca e caixa preta.
+
+		\item[Objetivos Alcançados:] Validação de código escrito pela equipe de desenvolvimento, realização das análises estáticas, inspeção manual de código, estimativa de defeitos, implementação de testes caixa branca e caixa preta, \textit{feedback} dos resultados para a equipe de desenvolvimento.
+\end{description}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+A proposta inicial do projeto era acompanhar e orientar a equipe de Técnicas de Programação 
+durante o desenvolvimento do projeto afim de verificar se as técnicas propostas na disciplina 
+estavam sendo bem utilizadas e gerando, por consequência, um código manutenível. A relevância 
+desse acompanhamento era baixa e, para ter uma maior participação durante o desenvolvimento, 
+foram adicionadas atividades que verificam e validam o que está sendo desenvolvido na disciplina 
+de técnicas dando uma maior garantia de produção de um código com boa legibilidade e 
+manutenibilidade. 
+
+
+As atividades que foram adicionadas afim de se obter um código manutenível: 
+\begin{description}
+\item \textbf{Testes Caixa Branca}: metodologia onde os casos de teste são gerados tendo conhecimento da estrutura interna (lógica) do programa. São também denominados testes estruturais\cite{pasteur}.
+%
+\item [Testes Caixa Preta]: metodologia onde os casos de teste são gerados sem o conhecimento da estrutura interna do programa. Apenas o conhecimento das entradas e saídas possíveis para o programa é necessário. São também denominados testes funcionais\cite{pasteur}. 
+%
+\item [Inspeção de código]: A inspeção é um processo de revisão formal de software e corresponde a uma das mais importantes atividades de Garantia de Qualidade de Software, sendo que o principal objetivo é a descoberta antecipada de falhas (produção de uma saída incorreta em relação à especificação), de modo que eles não se propaguem para o passo seguinte do processo de software. Assim, a Engenharia de software tem utilizado a inspeção como um dos métodos mais eficientes e efetivos na busca por um produto de melhor qualidade \cite{felizardo2004apoio}. A \autoref{tab:coleta} foi utilizada para a coleta destas informações.
+%
+\item [Análise Estática]: métodos usados para garantir a qualidade do software que não necessita de uma versão executável do programa. Por este motivo podem ser utilizadas em todas as fases do desenvolvimento do software, pode verificar tanto o produto quanto o processo de software \cite{melo2009inspeccao}.
+%
+\item [Elaborar plano de testes]: O plano de testes define os itens a serem testados a partir do escopo e objetivos do projeto, já previamente definidos.
+%
+\end{description}
+
+
+\begin{table}[htbp]
+\caption{Reunião de Inspeção para \textit{sprint} 3}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{|m{2cm}|m{2cm}|m{5cm}|c|c|c|c|c|c|c|c|}
+\hline
+\multicolumn{ 11}{|c|}{\textbf{Dados dos Defeitos}} \\ \hline
+\multicolumn{ 1}{|c|}{\textbf{Número}} & \multicolumn{ 1}{c|}{\textbf{Local}} & \multicolumn{ 1}{c|}{\textbf{Descrição}} & \multicolumn{ 2}{c|}{\textbf{Defeitos}} & \multicolumn{ 3}{c|}{\textbf{Engenheiro}} & \multicolumn{ 3}{c|}{\textbf{Grupos}} \\ \cline{ 4- 11}
+\multicolumn{ 1}{|l|}{} & \multicolumn{ 1}{l|}{} & \multicolumn{ 1}{l|}{} & \textbf{Critico} & \textbf{Leves} & \textbf{Ludimila} & \textbf{Luiz} & \textbf{Mateus} & \textbf{A} & \textbf{B} & \textbf{Comum} \\ \hline
+1 & Atlas. 35 & Número mágico & 1 &  & 1 & 1 &  & 1 &  & 0 \\ \hline
+2 & Atlas. 21 & Url devia ser const &  & 1 &  &  & 1 &  & 1 & 0 \\ \hline
+3 & Atlas. 55 & LoadJSON deveria utilizar Url & 1 &  & 1 & 1 & 1 & 1 & 1 & 0 \\ \hline
+4 & Atlas. 30 & Try identado errado &  & 1 &  &  & 1 &  & 1 & 0 \\ \hline
+5 & Atlas. 31 & Xobj não é nome adequado para uma variável & 1 &  &  &  & 1 &  & 1 & 0 \\ \hline
+6 & Atlas. 35 & Bloco if identado errado &  & 1 &  &  & 1 &  & 1 & 0 \\ \hline
+7 & Atlas. 36 & Linha superior a 80 caracteres &  & 1 &  & 1 &  & 1 &  & 0 \\ \hline
+8 & Atlas. 64 & Linha superior a 80 caracteres &  & 1 &  & 1 &  & 1 &  & 0 \\ \hline
+9 & Atlas. 81 & Função com muitos parâmetros &  & 1 & 1 & 1 & 1 & 1 & 1 & 0 \\ \hline
+10 & Atlas. 35 & Comportamento default &  & 1 & 1 &  &  & 1 &  & 0 \\ \hline
+11 & Atlas. 102 & Referência por ponto, não string (Dot notation) &  & 1 &  &  & 1 &  & 1 & 0 \\ \hline
+12 & Atlas. 81 & Parâmetros não utilizados (center\_x,center\_y) &  & 1 &  &  & 1 &  & 1 & 0 \\ \hline
+13 & Atlas. 60 & Falta comentário para número 0.5 &  & 1 & 1 &  &  & 1 &  & 0 \\ \hline
+14 & Atlas. 133 & Comentário com nome de função errado &  & 1 & 1 &  &  & 1 &  & 0 \\ \hline
+15 & \small{Atlas. 99|101|142|150} & Código não utilizado deve ser removido &  & 1 &  &  & 1 &  & 1 & 0 \\ \hline
+16 & \footnotesize{BoardGame. 0} & Módulo sem documentação & 1 &  & 1 & 1 & 1 & 1 & 1 & 0 \\ \hline
+17 & \footnotesize{BoardGame. 55} & Mispelling BOARD\_OFFSET &  & 1 &  &  & 1 &  & 1 & 0 \\ \hline
+18 & \footnotesize{BoardGame. 78|83} & Código duplicado &  & 1 &  &  & 1 &  & 1 & 0 \\ \hline
+19 & \footnotesize{BoardGame. 111|162} & Número mágico (scale) & 1 &  & 1 &  & 1 & 1 & 1 & 1 \\ \hline
+20 & Main. 0 & Módulo sem documentação & 1 &  & 1 & 1 & 1 & 1 & 1 & 1 \\ \hline
+21 & Main. 1 & Comentário das variáveis &  & 1 &  & 1 &  & 1 &  & 0 \\ \hline
+22 & Main. 7 & Flag Debug deveria ser variável & 1 &  &  &  & 1 &  & 1 & 0 \\ \hline
+23 & Main. 9 & Falta comentário de função & 1 &  &  & 1 & 1 & 1 & 1 & 0 \\ \hline
+\multicolumn{3}{|c|}{\textbf{Total}} & \textbf{8} & \textbf{15} & \textbf{9} & \textbf{9} & \textbf{16} & \textbf{9} & \textbf{15} & \textbf{2} \\ \hline
+\end{tabular}
+}
+\label{tab:coleta}
+\end{table}
+
